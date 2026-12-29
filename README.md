@@ -11,6 +11,10 @@ Examples and notes based on Dave Gray's video course:
 - [Lesson 02: Welcome message](lesson02/README.md)
 - [Lesson 03: Conditional expressions](lesson03/README.md)
 - [Lesson 04: Data types](lesson04/README.md)
+- [Lesson 05: Rock, paper, scissors](lesson05/README.md)
+- [Lesson 06: Lists and tuples](lesson06/README.md)
+- [Lesson 07: Dictionaries and sets](lesson07/README.md)
+- [Lesson 08: Loops and replaying the game](lesson08/README.md)
 
 ## VS Code and AI assistants
 
